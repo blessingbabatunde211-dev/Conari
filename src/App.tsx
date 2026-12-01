@@ -3,6 +3,7 @@ import Cursor from './components/Cursor';
 import Nav from './components/Nav';
 import Hero from './components/Hero';
 import Collection from './components/Collection';
+import ConariMotion from './components/ConariMotion';
 import Vision from './components/Vision';
 import Community from './components/Community';
 import Footer from './components/Footer';
@@ -14,6 +15,21 @@ export default function App() {
       <Nav />
       <main>
         <Hero />
+                {/* CONARI MOTION EXPERIENCE */}
+        <section className="bg-[#fafafa] px-5 py-16 md:py-24">
+          <div className="mx-auto max-w-6xl">
+            <div className="mb-6 text-center">
+              <p className="text-[10px] uppercase tracking-[0.4em] text-[#0a0a0a]/40">
+                Art in Motion — Conari
+              </p>
+              <h2 className="mt-4 font-display text-3xl font-light tracking-wide md:text-5xl">
+                Thought. Movement. Expression.
+              </h2>
+            </div>
+
+            <ConariMotion variant="large" />
+          </div>
+        </section>
 
         {/* CONARI CINEMATIC VIDEO */}
         <section className="bg-[#0a0a0a] text-white px-5 py-16 md:py-24">
