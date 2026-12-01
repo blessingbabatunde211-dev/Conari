@@ -1,3 +1,4 @@
+import ConariMotion from "./ConariMotion";
 export default function Hero() {
   return (
     <section
@@ -30,6 +31,9 @@ export default function Hero() {
           <span className="block h-full w-full origin-top animate-pulse bg-[#0a0a0a]/60" />
         </span>
       </a>
+            <div className="pointer-events-none mt-8 w-full max-w-lg opacity-80">
+        <ConariMotion variant="hero" />
+      </div>
     </section>
   );
 }
